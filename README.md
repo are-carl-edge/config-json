@@ -1,6 +1,6 @@
 KORA CORE []
 Tiger: VNC
-
+https://tigervnc.org/
 ```
 https://github.com/are-carl-edge/ving/blob/main/README.md 7:48
 
